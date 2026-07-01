@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0199/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0199/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說梵志女首意經
+  identifiers:
+    krp: KR6i0199
+    cbeta: T14n0567
+    cbeta_old_id: T14n0567
+    authorityid: CA0000965
+    json_key: T0567
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0567.xml
+    old_id: T14n0567
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0199_000-T.yaml, hash: 'sha256:ed006a0660e0c3a1f232dd33ee930417fb6a75b7f1785cced0877fea90db688a'}
+  - {seq: 1, filename: KR6i0199_001-T.yaml, hash: 'sha256:e07c600d7336437c196998160dc05a50cccc04dba1717bb38cc07d7b11595a57'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0199_000-T.markers.yaml, hash: 'sha256:36ee8a857b159b25d438e8d5688e1eb42815033dc48e1306b17beb2afe28091d'}
+  - {seq: 1, role: markers, filename: assets/KR6i0199_001-T.markers.yaml, hash: 'sha256:a9d67ffaf284df8438d2b25c21fb9621ffceeaab066efcf0031aa3b9f0986b00'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0199_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2080
+  label: 佛說梵志女首意經
+  type: juan
+  level: 1
+hash: sha256:552a49f56fca49cdc3504dbf709ebdb7d98c83447d16bc627744e030691a31ce

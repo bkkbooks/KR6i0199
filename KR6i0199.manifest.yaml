@@ -1,0 +1,60 @@
+canonical_identifier: bkk:krp/KR6i0199/v1
+canonical_location: https://kanripo.org/bkk/KR6i0199/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說梵志女首意經
+  identifiers:
+    alt_id:
+    - T14n0567
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0567.xml
+    old_id: T14n0567
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 知
+  label: 知
+  source_xml_id: wit5
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 明異
+  label: 明異
+  source_xml_id: wit7
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0199_000.yaml, hash: 'sha256:ed006a0660e0c3a1f232dd33ee930417fb6a75b7f1785cced0877fea90db688a'}
+  - {seq: 1, filename: KR6i0199_001.yaml, hash: 'sha256:b5928290248d9ba661dedc2aca3ba662e00551593c99b065283744e4cec74b2d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0199_001.markers.yaml, hash: 'sha256:1c117a78e27030a95962b9f490143661b5a6e2714bdb25147ba82d39de53a5b9'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0199_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2080
+  label: 佛說梵志女首意經
+  type: juan
+  level: 1
+hash: sha256:f98c54afdda89928f1d5528d24624e63cb0800535f686007ce45ae1dc3f55503
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

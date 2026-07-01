@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0199/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說梵志女首意經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0567.xml
+    old_id: T14n0567
+hash: sha256:ed006a0660e0c3a1f232dd33ee930417fb6a75b7f1785cced0877fea90db688a
