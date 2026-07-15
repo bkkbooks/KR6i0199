@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0199/v1
 canonical_location: https://kanripo.org/bkk/KR6i0199/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說梵志女首意經
   identifiers:
@@ -40,10 +40,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0199_000.yaml, hash: 'sha256:ed006a0660e0c3a1f232dd33ee930417fb6a75b7f1785cced0877fea90db688a'}
-  - {seq: 1, filename: KR6i0199_001.yaml, hash: 'sha256:e07c600d7336437c196998160dc05a50cccc04dba1717bb38cc07d7b11595a57'}
+  - {seq: 1, filename: KR6i0199_001.yaml, hash: 'sha256:d02e9e9f369a9b71edbff2204d1d5477b065fb0efc822a8af4a413410b7a77f7'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0199_000.markers.yaml, hash: 'sha256:e143bc8f833c009ced27675867e6db596085ac22d5c418c1f5cca4363ba5fac5'}
-  - {seq: 1, role: markers, filename: assets/KR6i0199_001.markers.yaml, hash: 'sha256:6ea15649f0e902a314f37d2ef1bea39ff5178a131dd1b875a67cc49f4172165d'}
+  - {seq: 1, role: markers, filename: assets/KR6i0199_001.markers.yaml, hash: 'sha256:e042c06ab62579b87794c9e056c23d9c0e10de57f0707d6711cf37021f8366f6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -55,4 +55,7 @@ table_of_contents:
   label: 佛說梵志女首意經
   type: juan
   level: 1
-hash: sha256:e2f961ebcdbdce880273f3b89cb2eb13ad463cd73d1e210d42d99b36abfe0783
+hash: sha256:8f855991f97663d0712afb3224e235395e901deb52dfd8c478f7fa8081e84714
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
